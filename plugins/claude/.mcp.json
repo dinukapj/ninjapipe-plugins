@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ninjapipe": {
+      "type": "http",
+      "url": "https://ninjapipe.app/mcp"
+    }
+  }
+}

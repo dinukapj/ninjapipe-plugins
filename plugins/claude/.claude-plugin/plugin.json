@@ -1,0 +1,16 @@
+{
+  "name": "ninjapipe",
+  "displayName": "NinjaPipe",
+  "version": "1.0.0",
+  "description": "Find contacts, log notes, create tasks, and move pipeline cards in your NinjaPipe workspace.",
+  "author": {
+    "name": "NinjaPipe",
+    "email": "support@ninjapipe.com",
+    "url": "https://ninjapipe.com"
+  },
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://docs.ninjapipe.app/docs/features/mcp-ai-assistants",
+  "supportUrl": "https://ninjapipe.com",
+  "privacyPolicyUrl": "https://ninjapipe.com/privacy"
+}
